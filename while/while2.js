@@ -4,7 +4,7 @@ let kesmalarsoni=0
 while(a>=b){
     a=a-b;
     kesmalarsoni++;
-    console.log('bosh qism',kesmalarsoni);
+    console.log('bosh qism',a);
 
 }
 console.log('soni',kesmalarsoni);
